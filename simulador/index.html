@@ -1,0 +1,8 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Simulador de celular</title>
+<style>body{margin:0;min-height:100vh;background:#20272b;color:#fff;font:16px Arial;display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0;box-sizing:border-box}button{font:inherit;padding:10px 16px;border:0;border-radius:6px;margin:0 4px;cursor:pointer}button.on{background:#fc0}#v{position:relative}#f{position:absolute;left:0;top:0;transform-origin:0 0;background:#000;padding:12px;border-radius:44px;box-shadow:0 20px 60px #0009}iframe{display:block;border:0;border-radius:32px;background:#003e54}</style>
+<div id="b"></div><div id="v"><div id="f"><iframe src="http://localhost:4173" title="Site no celular"></iframe></div></div>
+<script>
+const T=[['iPhone',390,844],['Android pequeno',360,640],['Celular grande',430,932],['Deitado',844,390]];let a=T[0];const i=document.querySelector('iframe'),f=document.querySelector('#f'),v=document.querySelector('#v');
+function r(){i.style.width=a[1]+'px';i.style.height=a[2]+'px';const w=a[1]+24,h=a[2]+24,s=Math.min(1,(innerHeight-90)/h,(innerWidth-30)/w);f.style.transform=`scale(${s})`;v.style.width=w*s+'px';v.style.height=h*s+'px';[...b.children].forEach((e,k)=>e.className=T[k]===a?'on':'')}
+T.forEach(t=>{const e=document.createElement('button');e.textContent=t[0];e.onclick=()=>{a=t;r()};b.append(e)});const b0=document.querySelector('#b');addEventListener('resize',r);r()
+</script></html>

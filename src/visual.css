@@ -1,0 +1,12 @@
+.numeros{background-color:var(--petro);background-size:cover;background-position:center;color:#fff;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:72px var(--m)}.numeros b{display:block;font-size:clamp(3rem,6vw,5.6rem);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--sol);font-variant-numeric:tabular-nums}.numeros span{display:block;margin-top:12px;max-width:15em;line-height:1.35}
+.rico .servicos,.rico .empresa{background-size:1600px auto;background-position:center top}
+.corte{display:block;width:100%;margin-top:30px;fill:none;stroke:#8fc4d4;stroke-width:2}.corte path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s ease-in-out}.corte .y{stroke:var(--sol);transition-delay:.7s}.corte.viu path{stroke-dashoffset:0}
+.rico .cartao:nth-child(n+2){position:relative}.rico .cartao .ico{transition:transform .5s cubic-bezier(.16,1,.3,1)}.rico .cartao:hover .ico{transform:rotate(-6deg) scale(1.1)}
+.rico .cartao:nth-child(6){background:linear-gradient(90deg,#002a3af5 30%,#002a3a80),url(/img/obra-3.jpg) center/cover;color:#fff}
+.rico .trio article{background:#fff;box-shadow:0 18px 50px #003e5417}.rico .trio .ico{background:var(--sol)}.rico .nrs{background:var(--petro);color:#fff;border-radius:32px;padding:44px}.rico .nrs dt{color:var(--sol)}.rico .nrs .ico{background:#ffffff1a;color:var(--sol)}
+.rico .clientes{padding-top:20px}.rico .clientes li{border-radius:24px;box-shadow:0 14px 40px #003e5414;padding:12px 12px 20px;text-align:center}.rico .clientes img{margin:auto}.rico .clientes li span{font-size:15px;line-height:1.25;display:block}
+@media(max-width:1000px){.numeros{grid-template-columns:1fr 1fr}.rico .clientes ul{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){.numeros{padding:52px var(--m);gap:34px 20px}.rico .nrs{padding:26px;border-radius:24px}.rico .clientes ul{grid-template-columns:1fr 1fr;gap:12px}.rico .cartao:nth-child(6){background:linear-gradient(#002a3ae0,#002a3ae0),url(/img/obra-3.jpg) center/cover}}
+@media(prefers-reduced-motion:reduce){.corte path{stroke-dashoffset:0}}
+.fachada{stroke:var(--petro)}.fachada .y{stroke:var(--petro);stroke-width:4}
+@media(max-width:1000px){.fachada{display:none}}
